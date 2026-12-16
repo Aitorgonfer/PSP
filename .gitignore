@@ -1,4 +1,21 @@
-.settings/
+# ===============================
+#  Java + Eclipse
+# ===============================
+
+# Binarios compilados
 bin/
-.classpath
+*.class
+
+# Configuración de Eclipse
+.metadata/
+.settings/
 .project
+.classpath
+
+# Logs y temporales
+*.log
+*.tmp
+
+# Ficheros del sistema operativo
+.DS_Store
+Thumbs.db

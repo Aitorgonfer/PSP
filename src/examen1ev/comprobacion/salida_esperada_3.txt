@@ -1,0 +1,3 @@
+Mensajes enviados: 5
+Respuesta del hijo: ADIOS
+Código de salida del hijo: 0
